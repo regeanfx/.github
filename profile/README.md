@@ -1,9 +1,3 @@
-<p align="center">
-  <img width="1040" alt="RegeanFX" src="https://github.com/user-attachments/assets/26c7423b-0576-4aaf-bb0a-7f0267fc000b" />
-</p>
-
----
-
 <h1 align="center">RegeanFX Sound Labs</h1>
 
 <p align="center">
